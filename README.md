@@ -143,9 +143,11 @@
   <a href="https://ko-fi.com/ION606"> <img src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="Ko-fi" /> </a>
 </p>
 
-<p align="center">
+
+
+<!-- <p align="center">
   Number of cute people who have viewed my profile<br>
   <img src="https://profile-counter.glitch.me/ion606/count.svg" alt="Profile Views"/>
 </p>
 
-<!-- <img align="center" src="https://user-images.githubusercontent.com/58801387/236281561-eab2e67a-4262-4418-b833-ef8e16642c09.png" alt="Banner"/> -->
+<img align="center" src="https://user-images.githubusercontent.com/58801387/236281561-eab2e67a-4262-4418-b833-ef8e16642c09.png" alt="Banner"/> -->
